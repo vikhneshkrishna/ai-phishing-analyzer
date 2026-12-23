@@ -1,39 +1,32 @@
-
-# Python cache files
 __pycache__/
 *.pyc
 *.pyo
+.pytest_cache/
 
-# Virtual environments
 .venv/
 venv/
 
-# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Generated investigation reports
 reports/
 investigation.json
 investigation.txt
 login_report.json
 security.log
 
-# Email evidence
 *.eml
+!sample_email.eml
+!normal_email.eml
 
-# Practice files
-practice.py
-calculator.py
-
-# Previous application versions
-main_v*.py
-
-# Local editor settings
 .vscode/
 
-# Testing cache
-.pytest_cache/
-
+practice.py
+practice_ai.py
 practice_streamlit.py
+calculator.py
+main_v*.py
+
+token.json
+credentials.json

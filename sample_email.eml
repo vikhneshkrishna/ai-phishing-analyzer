@@ -1,0 +1,23 @@
+From: Microsoft Security <security@micros0ft-support.example>
+To: employee@example.com
+Subject: URGENT: Account suspended
+Reply-To: collection@other.example
+Return-Path: <bounce@other.example>
+Authentication-Results: mx.example; spf=fail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear Employee,
+
+Your account has been suspended due to suspicious activity.
+
+Please verify your password immediately.
+
+Visit the following website:
+
+http://micros0ft-support.example/login
+
+Failure to comply may result in permanent account suspension.
+
+Thank you,
+Microsoft Security Team

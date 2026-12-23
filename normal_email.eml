@@ -1,0 +1,19 @@
+From: John Smith <john@example.com>
+To: employee@example.com
+Subject: Lunch tomorrow
+Reply-To: john@example.com
+Return-Path: <john@example.com>
+Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hi,
+
+Would you like to meet for lunch tomorrow?
+
+I was thinking we could meet around 12:30 PM.
+
+Let me know what time works for you.
+
+Thanks,
+John
